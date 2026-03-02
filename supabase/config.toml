@@ -1,0 +1,4 @@
+project_id = "wqgimbqsqxvbosxkwwcp"
+
+[functions.generate-strategy]
+verify_jwt = false
